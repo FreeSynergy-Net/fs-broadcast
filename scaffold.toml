@@ -1,0 +1,43 @@
+# Blueprint of fs-broadcast (schema 2, ADR 0099). Data-only package: streams, targets and recordings belong to the module broadcast (repo fs-module-broadcast); the forms description lies in forms/.
+# Replaces the legacy code of this repo (the relay workspace): that line is Obsolete, nothing of it is kept usable.
+schema = 2
+
+[program]
+name = "broadcast"
+version = "0.0.1"
+skeleton = "0.1.0"
+capability = "streaming"
+categories = ["Network", "AudioVideo"]
+# Standard icon name (freedesktop Icon Naming Specification); the own icon of the old package stays in packaging/.
+icon = "camera-video"
+starter_min = "0.7.0"
+summary = { en = "Record once, send to many places", de = "Einmal aufnehmen, an viele Orte senden" }
+description = { en = "Make a stream, add the places it is sent to, and keep its key secret: see your streams, open one, rename it, rotate its key, stop it or delete it. So far the window works only with generated test records, not with real streams.", de = "Lege einen Stream an, füge die Orte hinzu, an die er gesendet wird, und halte seinen Schlüssel geheim: sieh deine Streams, öffne einen, benenne ihn um, erneuere seinen Schlüssel, stoppe oder lösche ihn. Das Fenster arbeitet bisher nur mit erzeugten Testdaten, noch nicht mit echten Streams." }
+
+[contract]
+version = "0.1"
+# Random 64-bit file id with the top bit set, drawn by hand on 30.12.2026 because the generator needs one before it will write; the tool must replace it when the module is in the catalog (CHECKLIST.md).
+id = "0xf1fdac3cebf9cce4"
+provides = []
+
+[ci]
+release = "69cdaed43570219cc5568b658d736b3ccc0ce3e8"
+
+# The module broadcast (fs-module-broadcast) owns the kind stream and its targets.
+[[module]]
+name = "broadcast"
+kind = "standard"
+version = "0.0.1"
+
+[[type]]
+name = "Stream"
+module = "broadcast"
+
+[[frontend]]
+standard = "broadcast"
+layout = "forms/broadcast.toml"
+covers = "all"
+
+[[help]]
+topic = "stream-key"
+text = { en = "The key of a stream is shown once, when you make or rotate it. Only a hash is kept, so nobody can read it again.", de = "Der Schlüssel eines Streams wird einmal angezeigt, wenn du ihn anlegst oder erneuerst. Gespeichert wird nur ein Hash, niemand kann ihn wieder lesen." }

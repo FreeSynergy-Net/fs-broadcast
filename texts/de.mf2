@@ -1,0 +1,13 @@
+# Wörter des Programms Broadcast (Unicode MessageFormat 2), ein Eintrag je Schlüssel aus forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
+broadcast-title = FreeSynergy Broadcast
+menu-streams = Streams
+menu-new-stream = Neuer Stream
+menu-rename = Stream umbenennen
+menu-add-target = Ziel hinzufügen
+menu-rotate-key = Neuen Schlüssel erzeugen
+menu-stop = Stream stoppen
+menu-delete = Stream löschen
+tab-streams = Streams
+tab-record = Stream
+broadcast-empty-title = Noch keine Streams
+broadcast-empty-text = Lege über das Menü Streams einen Stream an, er erscheint hier.

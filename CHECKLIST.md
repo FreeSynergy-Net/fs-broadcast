@@ -6,3 +6,5 @@ The program holds no code any more (the Rust was deleted; see the README for whe
 - [ ] The release notes of the first release of the description name the old packages `fs-broadcast` (0.0.2) as Obsolete
 
 Prepared with the help of an AI assistant (Claude).
+
+- [ ] Contract id in scaffold.toml was drawn by hand (30.12.2026): the tool replaces it once the module broadcast is in the catalog with a tag (the catalog line `broadcast` in fs-tool-release must carry it; until then the windows check shows version-unknown). The window shows the chosen stream with the block `detail-page`; a dedicated stream block (ingest address, targets) is a card for the forms catalog.
