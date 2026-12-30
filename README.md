@@ -2,7 +2,7 @@
 
 **Record once, send it to many places, and keep your stream key secret.**
 
-This repository is the program Broadcast. It holds no code: the code of the old program is gone (the program is replaced, not rebuilt, and the old package is obsolete). The program becomes a description (forms, texts, icon, packaging) over the module broadcast once that module is in the catalog; until then this repository only keeps its packaging files.
+This repository is the program Broadcast. It holds no code: the code of the old program is gone (the program is replaced, not rebuilt, and the old package is obsolete). The program is now a description (forms, texts, icon, packaging) over the module broadcast: `scaffold.toml`, `forms/broadcast.toml`, `texts/` and the generated files in `packaging/`.
 
 ## Where each part of the old program went
 

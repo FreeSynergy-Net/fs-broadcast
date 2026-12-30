@@ -8,3 +8,5 @@ The program holds no code any more (the Rust was deleted; see the README for whe
 Prepared with the help of an AI assistant (Claude).
 
 - [ ] Contract id in scaffold.toml was drawn by hand (30.12.2026): the tool replaces it once the module broadcast is in the catalog with a tag (the catalog line `broadcast` in fs-tool-release must carry it; until then the windows check shows version-unknown). The window shows the chosen stream with the block `detail-page`; a dedicated stream block (ingest address, targets) is a card for the forms catalog.
+
+- [ ] The command target.add carries the target key: the module's card (the door and the command log must never record it) before the program is offered for real.
