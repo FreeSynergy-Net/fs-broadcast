@@ -6,11 +6,11 @@ Version = tag; all crates of the workspace carry the same version.
 
 ### English
 
-- Docs: removed the per-figure "(sample)" marks; the preview marker appears once (banner and title), as in the window.
+- The program holds no code any more: the workspace (core, relay, server, client, simple, bin) and the design file of the old program are deleted. The README says where each part went (the relay and the streams, targets and recordings are the module `fs-module-broadcast`). The old package is obsolete; the description of the program follows once the module is in the catalog.
 
 ### Deutsch
 
-- Doku: die „(Beispiel)“-Marken an den einzelnen Zahlen entfernt; die Vorschau-Marke steht einmal (Banner und Titel), wie im Fenster.
+- Das Programm enthält keinen Code mehr: der Workspace (core, relay, server, client, simple, bin) und die Entwurfsdatei des alten Programms sind gelöscht. Die README sagt, wohin jeder Teil gegangen ist (Relay sowie Streams, Ziele und Aufnahmen sind das Modul `fs-module-broadcast`). Das alte Paket ist überholt; die Beschreibung des Programms folgt, sobald das Modul im Katalog steht.
 
 ## 0.0.2
 

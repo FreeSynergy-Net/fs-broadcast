@@ -1,10 +1,8 @@
 # Checklist: fs-broadcast
 
-The legacy broadcast program: its relay and core move into the module broadcast; this list holds upgrade candidates only.
+The program holds no code any more (the Rust was deleted; see the README for where each part went). What is left:
 
-These are the open items for this repo.
-
-- [ ] WATCH: rml_rtmp 0.8 (relay crate) has had no release since 2023-04-29; check for a maintained alternative before the relay moves into the module
-- [ ] capnp and capnp-rpc are 0.27 in the client and server crates; latest is 0.28.x; follows the contract line, not this repo
+- [ ] Write the description of the program (blueprint `scaffold.toml`, forms over the module's rows and single-record forms, texts, icon) as soon as the module `broadcast` is in the catalog of the blueprint tool (a catalog line of the module repo `fs-module-broadcast`); generate it with the blueprint tool, never by hand
+- [ ] The release notes of the first release of the description name the old packages `fs-broadcast` (0.0.2) as Obsolete
 
 Prepared with the help of an AI assistant (Claude).
