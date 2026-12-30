@@ -1,4 +1,5 @@
-# Release of FreeSynergy Broadcast on a version tag (fs-release caller, pinned).
+# Release of the data package fs-broadcast on a version tag (fs-release caller, pinned): ONE noarch RPM `fs-broadcast` (kind data, built from scaffold.toml).
+# No binary, no Cargo package: the program is data (forms/) plus the module named in scaffold.toml, which installs the command.
 name: release
 on:
   push: { tags: ["v*"] }
@@ -10,17 +11,13 @@ permissions:
   packages: write
 jobs:
   release:
-    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@d4eb70c626d126e06057d2fd66dd697a3b1e840e
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@69cdaed43570219cc5568b658d736b3ccc0ce3e8
     with:
-      # `fs-broadcast` holds the server (`fs-broadcast serve`) and the starter; `fs-broadcast-simple` is the frontend process.
-      binaries: fs-broadcast,fs-broadcast-simple
-      cargo-package: fs-broadcast-bin
-      ignore-binaries: fs-broadcast-server
+      kind: data
       name: fs-broadcast
-      kind: app
-      app-id: net.freesynergy.Broadcast
+      binaries: ""
       macos: false
-      windows-targets: ""   # Linux only for now: Unix sockets and Unix paths (Windows and macOS follow)
+      windows-targets: "x86_64"
     secrets:
       GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
       GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
